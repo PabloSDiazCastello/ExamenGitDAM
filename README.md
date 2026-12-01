@@ -15,16 +15,6 @@ incluir en la solución
 
 
 # EJERCICIO-2 (3 puntos): 
-Crea un repositorio local en una carpeta llamada "EJERCICIO_2_tuNombreApellidos" en el que debes crear un documento
-de texto llamado "asignaturas.txt". Realiza las modificaciones necesarias sobre el repositorio para provocar un
-merge de tipo FAST_FORWARD. Elimina la rama después del merge.
-
-Muestra una captura de pantalla con cada uno de los comandos necesarios. Debes mostrar como Git te informa de que
-se ha realizado el merge FAST_FORWARD.
-
-
-
-# EJERCICIO-3 (3 puntos):
 Crea un repositorio local en una carpeta llamada "EJERCICIO_3_tuNombreApellidos" en el que debes crear un documeto
 de texto llamado "palabras.txt". Realiza las modificaciones necesarias sobre el repositorio para provocar un conflicto
 de versiones. Elimina la rama al finalizar.
@@ -33,6 +23,17 @@ Muestra una captura de pantalla con cada uno de los comandos necesarios. Debes m
 conflicto y cual es el contenido del documento en el momento del conflicto. 
 
 Soluciona el conflicto y haz una captura de pantalla 
+
+
+
+# EJERCICIO-3 (3 puntos):
+
+Crea un repositorio local en una carpeta llamada "EJERCICIO_2_tuNombreApellidos" en el que debes crear un documento
+de texto llamado "asignaturas.txt". Realiza las modificaciones necesarias sobre el repositorio para provocar un
+merge de tipo FAST_FORWARD. Elimina la rama después del merge.
+
+Muestra una captura de pantalla con cada uno de los comandos necesarios. Debes mostrar como Git te informa de que
+se ha realizado el merge FAST_FORWARD.
 
 
 
